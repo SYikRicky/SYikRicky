@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 574" role="img" aria-label="Ricky's software factory. Ricky reaches a Mac mini server through Tailscale. On it, Herdr runs a planner, an orchestrator and developer agents. Hermes sends questions to Telegram, DECISIONS.md and Hindsight are the memory, and GitHub Actions checks every pull request before staging and production." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#9198a1"/></marker></defs>
+<style>.t{font-size:17px;font-weight:600;fill:#f0f6fc}.s{font-size:14px;fill:#9198a1}.h{font-size:14px;font-weight:600;fill:#9198a1}.l{stroke:#9198a1;stroke-width:1.6;fill:none}.m{text-anchor:middle}</style>
+<rect width="900" height="574" rx="10" fill="#0d1117"/>
+<rect x="212" y="8" width="680" height="444" rx="14" fill="#151b23" stroke="#3d444d" stroke-width="1.6"/>
+<text class="t" x="230" y="36">My Mac mini server</text>
+<rect x="228" y="50" width="648" height="138" rx="12" fill="#0d1117" stroke="#3d444d"/>
+<text class="h" x="244" y="74">Herdr runs the Claude Code sessions</text>
+<rect x="10" y="88" width="112" height="200" rx="10" fill="#3b2e0a" stroke="#d4a72c" stroke-width="1.6"/><text class="t m" x="66.0" y="184.0">Me</text><text class="s m" x="66.0" y="206.0">what to build</text>
+<rect x="244" y="88" width="176" height="80" rx="10" fill="#151b23" stroke="#ab7df8" stroke-width="1.6"/><text class="t m" x="332.0" y="124.0">Planner</text><text class="s m" x="332.0" y="146.0">grills me, writes specs</text>
+<rect x="460" y="88" width="176" height="80" rx="10" fill="#151b23" stroke="#ab7df8" stroke-width="1.6"/><text class="t m" x="548.0" y="124.0">Orchestrator</text><text class="s m" x="548.0" y="146.0">one session per issue</text>
+<rect x="688" y="82" width="176" height="80" rx="10" fill="#151b23" stroke="#ab7df8" stroke-width="1.6"/>
+<rect x="680" y="88" width="176" height="80" rx="10" fill="#151b23" stroke="#ab7df8" stroke-width="1.6"/><text class="t m" x="768.0" y="124.0">Developers</text><text class="s m" x="768.0" y="146.0">tests first, then code</text>
+<rect x="228" y="226" width="160" height="70" rx="10" fill="#0c2d4f" stroke="#4493f8" stroke-width="1.6"/><text class="t m" x="308.0" y="257.0">Hermes</text><text class="s m" x="308.0" y="279.0">brings me questions</text>
+<rect x="404" y="226" width="160" height="70" rx="10" fill="#0c2d4f" stroke="#4493f8" stroke-width="1.6"/><text class="t m" x="484.0" y="257.0">DECISIONS.md</text><text class="s m" x="484.0" y="279.0">every decision</text>
+<rect x="580" y="226" width="160" height="70" rx="10" fill="#0c2d4f" stroke="#4493f8" stroke-width="1.6"/><text class="t m" x="660.0" y="257.0">Hindsight</text><text class="s m" x="660.0" y="279.0">preferences, lessons</text>
+<rect x="228" y="346" width="648" height="90" rx="10" fill="#0f3a1f" stroke="#3fb950" stroke-width="1.6"/>
+<text class="t m" x="552" y="373">GitHub Actions + Claude review</text>
+<text class="s m" x="552" y="397">lint, types, module boundaries, unit, integration and end-to-end tests</text>
+<text class="s m" x="552" y="420">on runners I host myself</text>
+<rect x="700" y="494" width="176" height="70" rx="10" fill="#151b23" stroke="#9198a1" stroke-width="1.6"/><text class="t m" x="788.0" y="525.0">Staging</text><text class="s m" x="788.0" y="547.0">on a VPS</text>
+<rect x="404" y="494" width="176" height="70" rx="10" fill="#151b23" stroke="#9198a1" stroke-width="1.6"/><text class="t m" x="492.0" y="525.0">Production</text><text class="s m" x="492.0" y="547.0">on a VPS</text>
+<path class="l" d="M122 128H242" marker-end="url(#a)"/>
+<path class="l" d="M124 261H226" marker-end="url(#a)" marker-start="url(#a)"/>
+<path class="l" d="M420 128H458" marker-end="url(#a)"/>
+<path class="l" d="M636 128H678" marker-end="url(#a)"/>
+<path class="l" d="M308 190V224" marker-end="url(#a)" marker-start="url(#a)"/>
+<path class="l" d="M484 190V224" marker-end="url(#a)" marker-start="url(#a)"/>
+<path class="l" d="M660 190V224" marker-end="url(#a)" marker-start="url(#a)"/>
+<path class="l" d="M776 168V344" marker-end="url(#a)"/>
+<path class="l" d="M832 346V170" marker-end="url(#a)"/>
+<path class="l" d="M788 436V492" marker-end="url(#a)"/>
+<path class="l" d="M700 529H582" marker-end="url(#a)"/>
+<text class="s m" x="167" y="118">Tailscale</text><text class="s m" x="168" y="251">Telegram</text>
+<text class="s" x="768" y="322" text-anchor="end">pull request</text><text class="s" x="840" y="322">fix</text>
+<text class="s" x="798" y="476">merge</text><text class="s m" x="641" y="518">I approve</text></svg>
