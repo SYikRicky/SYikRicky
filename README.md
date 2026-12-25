@@ -22,8 +22,9 @@ I'm a Computer Engineering student at CUHK in Hong Kong, heading into **AI engin
 | Project | What it does | Result |
 |---|---|---|
 | [**CreditRent**](https://app.creditrent.com.hk)<br>client work | Lets tenants pay rent by credit card, with recurring payments and 3-D Secure. I built the whole environment too | Live. 800+ pull requests merged in seven weeks |
+| **Context tools for AI agents**<br>HKICL | Lets agents look up facts instead of guessing: specification search (agentic RAG, using BM25 in Qdrant), a graph of the codebase (Neo4j and Graphify), bug tracker details and read-only database queries | Works in Open WebUI through an MCP server, and in OpenCode through CLI tools and a skill |
+| **Pull request reviewer**<br>HKICL | An AI agent that reads a change, checks it with the context tools above and its own review skills, and comments on the code | Helped review about 50 pull requests |
 | **Issue sync**<br>HKICL | Keeps two separate bug trackers in step during user acceptance testing, without leaking private issues | 500+ issues synced |
-| **Pull request reviewer**<br>HKICL | An AI agent that reads a change, finds the related specification and comments on the code | Helped review about 50 pull requests |
 | [**RegPulse**](https://www.youtube.com/watch?v=2vOVC3xIzlQ)<br>demo video | Finds company policies affected by a new law and drafts the changes | Top 7 finalist, iFX Hackathon 2026 |
 
 HKICL (Hong Kong Interbank Clearing Limited) runs Hong Kong's interbank payment systems. I was an application development trainee there in 2026.
@@ -32,7 +33,7 @@ HKICL (Hong Kong Interbank Clearing Limited) runs Hong Kong's interbank payment 
 
 ## 🧰 Tools
 
-**Build:** Python, TypeScript, FastAPI, React, PostgreSQL, LangGraph<br>
+**Build:** Python, TypeScript, FastAPI, React, PostgreSQL, LangGraph, MCP, Qdrant, Neo4j<br>
 **Run:** Docker, GitHub Actions, Linux, VPS, Caddy, Tailscale<br>
 **AI workflow:** Claude Code, [Herdr](https://herdr.dev), [Hermes](https://github.com/NousResearch/hermes-agent), [Hindsight](https://github.com/hindsightai/hindsight), spec-driven and test-driven development
 
